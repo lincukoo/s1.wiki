@@ -2,7 +2,7 @@ This is a universal Zigbee USB dongle. It can be used as a Zigbee gateway in Hom
 [Zigbee USB dongle](https://github.com/lincukoo/USB-Dongle/tree/main/firmware)  
 
 The dongle is pre-flashed with coordinator firmware, you can also flash router firmware to extend the network range.  
-[Firmware](https://lincukoo/github.com/dongle)  
+[Firmware](https://lincukoo.github.com/dongle)  
 
 
 The dongle support a variety of zigbee end devices,such as:  
